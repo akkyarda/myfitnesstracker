@@ -161,8 +161,6 @@ xlabel("x meter");
 ylabel("y meter");
 zlabel("z meter");
 
-%%%DEEPSEEK
-
 ground_truth = struct();
 ground_truth.time = [0; 60; 120; 230]; % Timestamps in seconds
 ground_truth.activity = {'standing'; 'slow_walking'; 'fast_walking'; 'standing'};
