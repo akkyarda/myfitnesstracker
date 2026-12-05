@@ -49,3 +49,5 @@ wmline(s, 'Color', colors, 'Width', 5);
 wmzoom(16);
 
 end
+
+% NOTE: This helper function was provided as part of course materials.
