@@ -16,3 +16,5 @@ end
     newArray = newArray - first;  
 
 end
+
+% NOTE: This helper function was provided as part of course materials.
